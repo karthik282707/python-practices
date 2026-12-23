@@ -1,0 +1,8 @@
+a=int(input())
+b=int(input())
+c=divmod(a,b)
+e=chr(a)
+d=pow(a,b)
+print(c)
+print(d)
+print(e)
